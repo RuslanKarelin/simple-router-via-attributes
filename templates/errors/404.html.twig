@@ -1,0 +1,5 @@
+{% if request.contentTypeIsJson() %}
+{% include 'errors/404.json.html.twig' with {'request': request, 'exception': exception} %}
+{% else %}
+404 Not Found
+{% endif %}

@@ -1,0 +1,9 @@
+# Docker
+data/
+docker/.env
+
+.env
+vendor/
+.vscode/
+.idea/
+phpstan.neon

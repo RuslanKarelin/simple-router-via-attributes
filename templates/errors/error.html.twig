@@ -1,0 +1,5 @@
+{% if request.contentTypeIsJson() %}
+{% include 'errors/error.json.html.twig' with {'request': request, 'exception': exception} %}
+{% else %}
+{{ exception.getMessage() }}
+{% endif %}
